@@ -1,0 +1,1 @@
+Bitte gib deine Zugangsdaten nicht an Dritte weiter. Dadurch bleibt gewährleistet, dass die Bandbreite, die dem Plexflix-Server zur Verfügung steht, für alle Nutzer reicht. Wenn das automatisierte System feststellt, dass Accountdaten weitergegeben wurden, wird der betreffende Account von der Nutzung ausgeschlossen. 
