@@ -15,6 +15,7 @@ Dies kannst du in jeder deiner Plex-Apps machen. Als Beispiel zeige ich dir die 
 ![{36EBD9E6-B32A-405D-B08A-285706AA9FAE}](https://github.com/user-attachments/assets/fea4d7e4-6109-4fb4-865a-c942a49a8661)
 
 3. Ein **Klick auf die drei Punkte**, beispielsweise neben "Filme" unter dem Hauptpunkt "Plexflix", öffnet ein Menü.** Klicke hier auf "Anheften"**.
+
 ![{F36E72A2-E0CD-484E-AFDA-57F9B91DC190}](https://github.com/user-attachments/assets/38465fd5-4101-4713-9351-42829b71b01d)
 
 4. Wiederhole diesen Vorgang für jede unter "Plexflix" aufgelistete Kategorie und kehre dann über "Angeheftet" zu deinem Hauptmenü zurück
