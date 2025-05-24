@@ -1,4 +1,4 @@
-Bevor du die volle Plexflix-Erfahrung haben kannst, stell bitte sicher, dass du deine Bandbreite richtig eingestellt hast und Zugriff auf alle Medien hast.
+Bevor du die volle Plexflix-Erfahrung haben kannst, stell bitte sicher, dass du deine Bandbreite richtig eingestellt hast und Zugriff auf alle Medien hast. Außerdem erkläre ich dir hier, wie du nicht nur die neuesten Medien siehst, [sondern alle verfügbaren Filme und Serien](xxx).
 
 ## Bandbreite einstellen
 Bitte stelle deine Bandbreite in deinen Einstellungen auf ca. 5 - 8 MBit/s. Damit stellst du sicher, dass du eine gute Qualität hast. Stelle vorher sicher, dass deine Internetleitung das auch hinbekommt, sonst kommt es zu Rucklern.
