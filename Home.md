@@ -8,6 +8,9 @@ Du wirst im Laufe deiner Einladung zum Streamen von mir **einen Benutzernamen un
 ## Serverzeiten
 Der Server ist von ca. 7:30 Uhr morgens bis 2:00 Uhr nachts erreichbar. Dazwischen ist er für automatische Wartungsarbeiten sowie aus Stromspargründen nicht erreichbar.
 
+## Hä? Der Server funktioniert nicht?!
+Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. In diesem Fall sag mir doch einfach kurz bescheid, dann schaue ich schnellstmöglich mal nach.
+
 ## Was, wenn ich etwas schauen möchte, das nicht verfügbar ist?
 Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das Request-Tool gewährt. **[Das Request-Tool erreichst du hier](https:\\request.rinderhacktv.net)**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest. Bitte beachte dabei, dass du Medien, die du gerne sehen möchtest, **nur im angemessenen Ausmaß anfragst**, d.h. zum Beispiel nicht 16 Staffeln Supernatural auf einmal; das kann dazu führen, dass der Server zeitweise überlastet ist. Zudem sind die meisten Medien nur in OV erhältlich.
 
