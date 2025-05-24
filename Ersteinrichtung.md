@@ -1,7 +1,7 @@
 Bevor du die volle Plexflix-Erfahrung haben kannst, stell bitte sicher, dass du deine [Bandbreite richtig eingestellt hast](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#bandbreite-einstellen) und [dein Startmenü korrekt eingerichtet](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#mediatheken-und-hauptmen%C3%BC-einrichten) hast. Außerdem erkläre ich dir hier, wie du nicht nur die neuesten Medien siehst, [sondern alle verfügbaren Filme und Serien](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#gesamte-mediathek-durchsuchen), [die Mediathek filterst](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#mediathek-durchsuchen-und-filtern) und mehr zu [deinen liebsten Schauspieler:innen findest](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#mehr-zu-deinen-lieblingsschauspielerinnen).
 
 ## Bandbreite einstellen
-Bitte stelle deine Bandbreite in deinen Einstellungen auf ca. 5 - 8 MBit/s. Damit stellst du sicher, dass du eine gute Qualität hast. Stelle vorher sicher, dass deine Internetleitung das auch hinbekommt, sonst kommt es zu Rucklern.
+Bitte stelle deine **Bandbreite **in deinen Einstellungen auf **ca. 5 - 8 MBit/s**. Damit stellst du sicher, dass du eine gute Qualität hast. Stelle vorher sicher, dass deine Internetleitung das auch hinbekommt, sonst kommt es zu Rucklern.
 
 ## Mediatheken und Hauptmenü einrichten
 Wenn du Plex zum ersten Mal startest, wirst du nur Inhalte sehen, die kostenfrei von Plex zur Verfügung gestellt werden. Die sind aber zum Großteil... _nicht gut_..., weswegen wir das Menü kurz neu sortieren müssen.
