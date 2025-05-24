@@ -2,19 +2,21 @@
 
 # Hallo und willkommen bei Plexflix!
 
-Sämtliches Streaming von Filmen uns Serien läuft über die von mir verwendete Software "Plex" (daher auch der Name meines Servers). Die Nutzung der Software ist vollkommen legal und kostet dich nichts. Alle Kosten für Hardware, Lizenzen und anderes liegen komplett bei mir.
+Sämtliches Streaming von Filmen uns Serien läuft über die von mir verwendete Software "Plex" (daher auch der Name meines Servers). Die Nutzung der Software ist vollkommen legal und kostet dich nichts. Alle Kosten für Hardware, Lizenzen und Gebühren liegen komplett bei mir.
 
 ## Wie kann ich Filme und Serien schauen?
 Du wirst im Laufe deiner Einladung zum Streamen von mir **einen Benutzernamen und ein Passwort** zugesandt bekommen. Falls dies noch nicht passiert ist, erinnere mich nochmal kurz daran :) Diese Daten brauchst du für deine Anmeldung in der **Plex-App** und [im Browser](https://app.plex.tv/desktop/), worüber du ganz einfach auf die gesamte Mediathek zugreifen kannst. Diese App ist für so ziemlich jedes Endgerät verfügbar, sei es für deinen Smart-TV, dein Handy, deinen Fire-TV-Stick, deine PS5 oder dein Apple-TV. Einfach im jeweiligen App-Store vorbeischauen und herunterladen.
 
+Plexflix kannst du dann so einfach und intuitiv benutzen wie z.B. Netflix, inklusive Überspringen von Intros, automatischem Abspielen der nächsten Folge und Synchronisierung deines Fortschritts über alle Geräte hinweg. Außerdem kommen täglich neue Inhalte hinzu!
+
 ## Serverzeiten
 Der Server ist von ca. 7:30 Uhr morgens bis 2:00 Uhr nachts erreichbar. Dazwischen ist er für automatische Wartungsarbeiten sowie aus Stromspargründen nicht erreichbar.
 
-## Hä? Der Server funktioniert nicht?!
-Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. In diesem Fall sag mir doch einfach kurz bescheid, dann schaue ich schnellstmöglich mal nach.
+## Hä? Der Server funktioniert grade nicht!
+Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. Bevor du mir bescheid sagst, damit ich alles schnellstmöglich wieder ans Laufen bekomme, schau bitte nach, ob es an deiner Internetverbindung oder einer falsch eingestellten Bandbreite liegt.
 
-## Was, wenn ich etwas schauen möchte, das nicht verfügbar ist?
-Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das Request-Tool gewährt. **Das Request-Tool erreichst du unter _**request(punkt)rinderhacktv(punkt)net**_**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest. Bitte beachte dabei, dass du Medien, die du gerne sehen möchtest, **nur im angemessenen Ausmaß anfragst**, d.h. zum Beispiel nicht 16 Staffeln Supernatural auf einmal; das kann dazu führen, dass der Server zeitweise überlastet ist. Zudem sind die meisten Medien nur in OV erhältlich.
+## Was, wenn ich etwas schauen möchte, das nicht auf Plexflix ist?
+Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das Request-Tool gewährt. **Das Request-Tool erreichst du unter _**request(punkt)rinderhacktv(punkt)net**_** (den direkten Link kannst du bei mir aber auch nochmal anfragen). Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest. Bitte beachte dabei, dass du Medien, die du gerne sehen möchtest, **nur im angemessenen Ausmaß anfragst**, d.h. zum Beispiel nicht 16 Staffeln Supernatural auf einmal; das kann dazu führen, dass der Server zeitweise überlastet ist. Zudem sind die meisten Medien nur in OV erhältlich. Deine Anfrage wird automatisch bearbeitet, so dass du einen Film bereits innerhalb von ca. 5 Minuten und eine Serie meist etwas später anschauen kannst (das liegt an den unterschiedlichen Datenmengen, die verarbeitet werden müssen).
 
 ## Bevor es losgeht...
 Bevor du loslegst, wirst du erstmal kurz ein paar Dinge einrichten müssen. [Wie das geht, erfährst du hier](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung).
