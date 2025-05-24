@@ -1,3 +1,5 @@
+![{6DDD165D-1257-484E-AA41-2A6CFEFAA62B}](https://github.com/user-attachments/assets/69ac1b5f-7361-4984-8e1e-5265999a4062)
+
 # Hallo und willkommen bei Plexflix!
 
 Sämtliches Streaming von Filmen uns Serien läuft über die von mir verwendete Software "Plex" (daher auch der Name meines Servers). Die Nutzung der Software ist vollkommen legal und kostet dich nichts. Alle Kosten für Hardware, Lizenzen und anderes liegen komplett bei mir.
