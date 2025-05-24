@@ -6,7 +6,7 @@ Bitte stelle deine Bandbreite in deinen Einstellungen auf ca. 5 - 8 MBit/s. Dami
 ## Mediatheken und Hauptmenü einrichten
 Wenn du Plex zum ersten Mal startest, wirst du nur Inhalte sehen, die kostenfrei von Plex zur Verfügung gestellt werden. Die sind aber zum Großteil... _nicht gut_..., weswegen wir das Menü kurz neu sortieren müssen.
 
-Dies kannst du in jeder deiner Plex-Apps machen. Als Beispiel zeige ich dir die Einrichtung im Browser.
+Dies kannst du in jeder deiner Plex-Apps machen. Als Beispiel zeige ich dir die Einrichtung im Browser, das ist aber analog auf (fast) allen anderen Geräten genauso.
 
 1. Am Anfang sieht deine Startseite ungefähr so aus. **Das ändern wir durch einen Klick auf "Mehr".**
 ![{E60A5A4C-37C9-49C7-8DDF-F2A736976698}](https://github.com/user-attachments/assets/f160bac5-b89e-4bac-8652-000f40021571)
