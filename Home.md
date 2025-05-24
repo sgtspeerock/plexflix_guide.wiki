@@ -16,7 +16,7 @@ Der Server ist von ca. 7:30 Uhr morgens bis 2:00 Uhr nachts erreichbar. Dazwisch
 Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. Bevor du mir bescheid sagst, damit ich alles schnellstmöglich wieder ans Laufen bekomme, schau bitte nach, ob es an deiner Internetverbindung oder einer falsch eingestellten Bandbreite liegt.
 
 ## Was, wenn ich etwas schauen möchte, das nicht auf Plexflix ist?
-Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das **Request-Tool** gewährt. **Das Request-Tool erreichst du unter _**request(punkt)rinderhacktv(punkt)net**_** (den direkten Link kannst du bei mir aber auch nochmal anfragen). Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest.
+Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das **Request-Tool** gewährt. **Das Request-Tool erreichst du unter der dir zugesandten Adresse**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest.
 
 Bitte beachte dabei, dass du Medien, die du gerne sehen möchtest, **nur im angemessenen Ausmaß anfragst**, d.h. zum Beispiel nicht 16 Staffeln Supernatural auf einmal; das kann dazu führen, dass der Server zeitweise überlastet ist. Zudem sind die meisten Medien nur in OV erhältlich.
 
