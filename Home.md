@@ -5,7 +5,10 @@ Sämtliches Streaming von Filmen uns Serien läuft über die von mir verwendete 
 ## Wie kann ich Filme und Serien schauen?
 Du wirst im Laufe deiner Einladung zum Streamen von mir **einen Benutzernamen und ein Passwort** zugesandt bekommen. Falls dies noch nicht passiert ist, erinnere mich nochmal kurz daran :) Diese Daten brauchst du für deine Anmeldung in der **Plex-App** und [im Browser](https://app.plex.tv/desktop/), worüber du ganz einfach auf die gesamte Mediathek zugreifen kannst. Diese App ist für so ziemlich jedes Endgerät verfügbar, sei es für deinen Smart-TV, dein Handy, deinen Fire-TV-Stick, deine PS5 oder dein Apple-TV. Einfach im jeweiligen App-Store vorbeischauen und herunterladen.
 
+## Was, wenn ich etwas schauen möchte, das nicht verfügbar ist?
+Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das Request-Tool gewährt. **[Das Request-Tool erreichst du hier](https:\\request.rinderhacktv.net)**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest. Bitte beachte dabei, dass du Medien, die du gerne sehen möchtest, **nur im angemessenen Ausmaß anfragst**, d.h. zum Beispiel nicht 16 Staffeln Supernatural auf einmal; das kann dazu führen, dass der Server zeitweise überlastet ist. Zudem sind die meisten Medien nur in OV erhältlich.
+
 ## Bevor es losgeht...
-Bevor du loslegst, wirst du erstmal kurz ein paar Dinge einrichten müssen. Wie das geht, erfährst du hier.
+Bevor du loslegst, wirst du erstmal kurz ein paar Dinge einrichten müssen. [Wie das geht, erfährst du hier](https://github.com/sgtspeerock/plexguide/wiki/Ersteinrichtung).
 
 Vergiss, nicht, dir auch **[die Regeln durchzulesen](https://github.com/sgtspeerock/plexguide/wiki/Regeln)**, damit alles reibungslos laufen kann.
