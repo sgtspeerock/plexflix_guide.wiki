@@ -12,9 +12,9 @@ Der Server ist von ca. 7:30 Uhr morgens bis 2:00 Uhr nachts erreichbar. Dazwisch
 Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. In diesem Fall sag mir doch einfach kurz bescheid, dann schaue ich schnellstmöglich mal nach.
 
 ## Was, wenn ich etwas schauen möchte, das nicht verfügbar ist?
-Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das Request-Tool gewährt. **[Das Request-Tool erreichst du hier](http:\\request.rinderhacktv.net)**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest. Bitte beachte dabei, dass du Medien, die du gerne sehen möchtest, **nur im angemessenen Ausmaß anfragst**, d.h. zum Beispiel nicht 16 Staffeln Supernatural auf einmal; das kann dazu führen, dass der Server zeitweise überlastet ist. Zudem sind die meisten Medien nur in OV erhältlich.
+Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das Request-Tool gewährt. **[Das Request-Tool erreichst du hier](request.rinderhacktv.net)**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest. Bitte beachte dabei, dass du Medien, die du gerne sehen möchtest, **nur im angemessenen Ausmaß anfragst**, d.h. zum Beispiel nicht 16 Staffeln Supernatural auf einmal; das kann dazu führen, dass der Server zeitweise überlastet ist. Zudem sind die meisten Medien nur in OV erhältlich.
 
 ## Bevor es losgeht...
-Bevor du loslegst, wirst du erstmal kurz ein paar Dinge einrichten müssen. [Wie das geht, erfährst du hier](https://github.com/sgtspeerock/plexguide/wiki/Ersteinrichtung).
+Bevor du loslegst, wirst du erstmal kurz ein paar Dinge einrichten müssen. [Wie das geht, erfährst du hier](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung).
 
-Vergiss, nicht, dir auch **[die Regeln durchzulesen](https://github.com/sgtspeerock/plexguide/wiki/Regeln)**, damit alles reibungslos laufen kann.
+Vergiss, nicht, dir auch **[die Regeln durchzulesen](https://github.com/sgtspeerock/plexflix_guide/wiki/Regeln)**, damit alles reibungslos laufen kann.
