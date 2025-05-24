@@ -1,4 +1,4 @@
-Bevor du die volle Plexflix-Erfahrung haben kannst, stell bitte sicher, dass du deine Bandbreite richtig eingestellt hast und Zugriff auf alle Medien hast. Außerdem erkläre ich dir hier, wie du nicht nur die neuesten Medien siehst, [sondern alle verfügbaren Filme und Serien](xxx).
+Bevor du die volle Plexflix-Erfahrung haben kannst, stell bitte sicher, dass du deine [Bandbreite richtig eingestellt hast](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#bandbreite-einstellen) und [dein Startmenü korrekt eingerichtet](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#mediatheken-und-hauptmen%C3%BC-einrichten) hast. Außerdem erkläre ich dir hier, wie du nicht nur die neuesten Medien siehst, [sondern alle verfügbaren Filme und Serien](xxx).
 
 ## Bandbreite einstellen
 Bitte stelle deine Bandbreite in deinen Einstellungen auf ca. 5 - 8 MBit/s. Damit stellst du sicher, dass du eine gute Qualität hast. Stelle vorher sicher, dass deine Internetleitung das auch hinbekommt, sonst kommt es zu Rucklern.
@@ -35,3 +35,18 @@ Dies kannst du in jeder deiner Plex-Apps machen. Als Beispiel zeige ich dir die 
 
 8. **Fertig!** Viel Spaß beim Schauen!
 
+## Gesamte Mediathek durchsuchen
+
+Wenn du abseits der neuesten Filme und Serien auf deiner Startseite tiefer in die Mediatheken eintauchen möchtest, kannst du entweder die integrierte Suchfunktion nutzen oder dich durch alle verfügbaren Medien inspirieren lassen. Dafür klicke einfach auf "Filme" (als Beispiel. Das gleiche geht natürlich auch für Serien und Anime, falls für dich freigegeben) und dann im oberen Bereich auf "Mediathek".
+
+![{F5B346D9-D755-4648-9C38-309BB46C2FB5}](https://github.com/user-attachments/assets/ab82e857-23d1-4203-aebe-3bc4ef760c10)
+
+Hier findest du auch die Sammlungen und kannst die Liste einfach nach Genres, Erscheinungsdatum und Bewertungen sortieren und filtern.
+
+![{429A3434-CCE0-4562-B9EE-EA0E2E74B5C5}](https://github.com/user-attachments/assets/3ceff23f-a466-4005-b7a7-ba6830b97513)
+
+Wenn dir ein:e bestimmte:r Schauspieler:in gut gefällt, kannst du durch einen Klick auf sein oder ihr Profilbild unter einem Film noch mehr Filme von ihr oder ihm finden
+
+![{FF83A567-D47C-4F09-AE16-574C8B455862}](https://github.com/user-attachments/assets/d6dfce35-1f8f-4610-a43c-6696f9501564)
+
+![{33EA887E-E8BB-4123-A398-CAB266BE131D}](https://github.com/user-attachments/assets/9aa3e607-e6a1-4ccd-b211-0faf5a4b390d)
