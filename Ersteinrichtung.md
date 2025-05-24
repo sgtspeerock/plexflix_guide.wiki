@@ -1,4 +1,4 @@
-Bevor du die volle Plexflix-Erfahrung haben kannst, stell bitte sicher, dass du deine [Bandbreite richtig eingestellt hast](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#bandbreite-einstellen) und [dein Startmenü korrekt eingerichtet](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#mediatheken-und-hauptmen%C3%BC-einrichten) hast. Außerdem erkläre ich dir hier, wie du nicht nur die neuesten Medien siehst, [sondern alle verfügbaren Filme und Serien](xxx).
+Bevor du die volle Plexflix-Erfahrung haben kannst, stell bitte sicher, dass du deine [Bandbreite richtig eingestellt hast](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#bandbreite-einstellen) und [dein Startmenü korrekt eingerichtet](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#mediatheken-und-hauptmen%C3%BC-einrichten) hast. Außerdem erkläre ich dir hier, wie du nicht nur die neuesten Medien siehst, [sondern alle verfügbaren Filme und Serien](xxx), die Mediathek filterst und mehr zu deinen liebsten Schauspieler:innen findest.
 
 ## Bandbreite einstellen
 Bitte stelle deine Bandbreite in deinen Einstellungen auf ca. 5 - 8 MBit/s. Damit stellst du sicher, dass du eine gute Qualität hast. Stelle vorher sicher, dass deine Internetleitung das auch hinbekommt, sonst kommt es zu Rucklern.
@@ -41,9 +41,13 @@ Wenn du abseits der neuesten Filme und Serien auf deiner Startseite tiefer in di
 
 ![{F5B346D9-D755-4648-9C38-309BB46C2FB5}](https://github.com/user-attachments/assets/ab82e857-23d1-4203-aebe-3bc4ef760c10)
 
-Hier findest du auch die Sammlungen und kannst die Liste einfach nach Genres, Erscheinungsdatum und Bewertungen sortieren und filtern.
+## Mediathek durchsuchen und filtern
+
+In der Mediathek findest du auch die Sammlungen und kannst die Liste einfach nach Genres, Erscheinungsdatum und Bewertungen sortieren und filtern.
 
 ![{429A3434-CCE0-4562-B9EE-EA0E2E74B5C5}](https://github.com/user-attachments/assets/3ceff23f-a466-4005-b7a7-ba6830b97513)
+
+## Mehr zu deinen Lieblingsschauspieler:innen
 
 Wenn dir ein:e bestimmte:r Schauspieler:in gut gefällt, kannst du durch einen Klick auf sein oder ihr Profilbild unter einem Film noch mehr Filme von ihr oder ihm finden
 
