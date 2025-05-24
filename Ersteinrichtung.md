@@ -4,7 +4,7 @@ Bevor du die volle Plexflix-Erfahrung haben kannst, stell bitte sicher, dass du 
 Bitte stelle deine Bandbreite in deinen Einstellungen auf ca. 5 - 8 MBit/s. Damit stellst du sicher, dass du eine gute Qualität hast. Stelle vorher sicher, dass deine Internetleitung das auch hinbekommt, sonst kommt es zu Rucklern.
 
 ## Mediatheken und Hauptmenü einrichten
-Wenn du Plex zum ersten Mal startest, wirst du nur Inhalte sehen, die kostenfrei von Plex zur Verfügung gestellt werden. Die sind aber zum Großteil... nicht gut..., weswegen wir das Menü kurz neu sortieren müssen.
+Wenn du Plex zum ersten Mal startest, wirst du nur Inhalte sehen, die kostenfrei von Plex zur Verfügung gestellt werden. Die sind aber zum Großteil... _nicht gut_..., weswegen wir das Menü kurz neu sortieren müssen.
 
 Dies kannst du in jeder deiner Plex-Apps machen. Als Beispiel zeige ich dir die Einrichtung im Browser.
 
