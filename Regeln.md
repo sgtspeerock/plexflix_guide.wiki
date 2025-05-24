@@ -1,1 +1,4 @@
-Bitte gib deine Zugangsdaten nicht an Dritte weiter. Dadurch bleibt gewährleistet, dass die Bandbreite, die dem Plexflix-Server zur Verfügung steht, für alle Nutzer reicht. Wenn das automatisierte System feststellt, dass Accountdaten weitergegeben wurden, wird der betreffende Account von der Nutzung ausgeschlossen. 
+# Plexflix-Regeln
+
+### Account-Sharing
+**Bitte nutze deinen Account nur selbst und gib deine Zugangsdaten nicht an Dritte weiter.** Damit wird sichergestellt, dass aufgrund der begrenzten Bandbreite niemand ausgebremst wird und alle ein gutes Streaming-Erlebnis haben. Bei ungewöhnlichen Aktivitäten behalte ich mir vor, den Zugang vorübergehend zu sperren.
