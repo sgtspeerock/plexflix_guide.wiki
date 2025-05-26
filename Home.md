@@ -4,6 +4,10 @@
 
 Sämtliches Streaming von Filmen uns Serien läuft über die von mir verwendete Software "Plex" (daher auch der Name meines Servers). Die Nutzung der Software ist vollkommen legal und kostet dich nichts. Alle Kosten für Hardware, Lizenzen und Gebühren liegen komplett bei mir.
 
+Bevor du loslegst, wirst du erstmal kurz ein paar Dinge einrichten müssen. [Wie das geht, erfährst du hier](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung).
+
+Vergiss, nicht, dir auch **[die Regeln durchzulesen](https://github.com/sgtspeerock/plexflix_guide/wiki/Regeln)**, damit alles reibungslos laufen kann.
+
 ## Wie kann ich Filme und Serien schauen?
 Du wirst im Laufe deiner Einladung zum Streamen von mir **einen Benutzernamen und ein Passwort** zugesandt bekommen. Falls dies noch nicht passiert ist, erinnere mich nochmal kurz daran :) Diese Daten brauchst du für deine Anmeldung in der **Plex-App** und [im Browser](https://app.plex.tv/desktop/), worüber du ganz einfach auf die gesamte Mediathek zugreifen kannst. Diese App ist für so ziemlich jedes Endgerät verfügbar, sei es für deinen Smart-TV, dein Handy, deinen Fire-TV-Stick, deine PS5 oder dein Apple-TV. Einfach im jeweiligen App-Store vorbeischauen und herunterladen.
 
@@ -19,8 +23,3 @@ Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Da
 Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das **Request-Tool** gewährt. **Das Request-Tool erreichst du unter der dir zugesandten Adresse**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest.
 
 Deine Anfrage wird automatisch bearbeitet, so dass du einen Film bereits innerhalb von ca. 5 Minuten und eine Serie meist etwas später anschauen kannst (das liegt an den unterschiedlichen Datenmengen, die verarbeitet werden müssen).
-
-## Bevor es losgeht...
-Bevor du loslegst, wirst du erstmal kurz ein paar Dinge einrichten müssen. [Wie das geht, erfährst du hier](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung).
-
-Vergiss, nicht, dir auch **[die Regeln durchzulesen](https://github.com/sgtspeerock/plexflix_guide/wiki/Regeln)**, damit alles reibungslos laufen kann.
