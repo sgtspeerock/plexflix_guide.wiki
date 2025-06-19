@@ -17,7 +17,7 @@ Plexflix kannst du dann so einfach und intuitiv benutzen wie z.B. Netflix, inklu
 Der Server ist von ca. 7:30 Uhr morgens bis 2:00 Uhr nachts erreichbar. Dazwischen ist er für automatische Wartungsarbeiten sowie aus Stromspargründen nicht erreichbar.
 
 ## Hä? Der Server funktioniert grade nicht!
-Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. Bevor du mir bescheid sagst, damit ich alles schnellstmöglich wieder ans Laufen bekomme, schau bitte nach, ob es an deiner Internetverbindung oder einer falsch eingestellten Bandbreite liegt.
+Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. Bevor du mir bescheid sagst, damit ich alles schnellstmöglich wieder ans Laufen bekomme, schau bitte nach, ob es an deiner Internetverbindung oder einer falsch eingestellten [Bandbreite](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#bandbreite-einstellen) liegt.
 
 ## Was, wenn ich etwas schauen möchte, das nicht auf Plexflix ist?
 Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das **Request-Tool** gewährt. **Das Request-Tool erreichst du unter der dir zugesandten Adresse**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest.
