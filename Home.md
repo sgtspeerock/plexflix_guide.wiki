@@ -23,3 +23,5 @@ Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Da
 Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das **Request-Tool** gewährt. **Das Request-Tool erreichst du unter der dir zugesandten Adresse**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest.
 
 Deine Anfrage wird automatisch bearbeitet, so dass du einen Film bereits innerhalb von ca. 5 Minuten und eine Serie meist etwas später anschauen kannst (das liegt an den unterschiedlichen Datenmengen, die verarbeitet werden müssen).
+
+Angefragte Medien werden nach 40 Tagen in die jeweilige "Bald nicht mehr verfügbar"-Sammlung verschoben und nach 30 weiteren Tagen gelöscht. Du kannst aber alles, was du verpasst hast, dir anzuschauen, jederzeit neu anfragen.
