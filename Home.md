@@ -9,7 +9,9 @@ Bevor du loslegst, wirst du erstmal kurz ein paar Dinge einrichten müssen. [Wie
 Vergiss, nicht, dir auch **[die Regeln durchzulesen](https://github.com/sgtspeerock/plexflix_guide/wiki/Regeln)**, damit alles reibungslos laufen kann.
 
 ## Wie kann ich Filme und Serien schauen?
-Du wirst im Laufe deiner Einladung zum Streamen von mir **einen Benutzernamen und ein Passwort** zugesandt bekommen. Falls dies noch nicht passiert ist, erinnere mich nochmal kurz daran :) Diese Daten brauchst du für deine Anmeldung in der **Plex-App** und [im Browser](https://app.plex.tv/desktop/), worüber du ganz einfach auf die gesamte Mediathek zugreifen kannst. Diese App ist für so ziemlich jedes Endgerät verfügbar, sei es für deinen Smart-TV, dein Handy, deinen Fire-TV-Stick, deine PS5 oder dein Apple-TV. Einfach im jeweiligen App-Store vorbeischauen und herunterladen.
+Du wirst im Laufe deiner Einladung zum Streamen von mir **einen Benutzernamen und ein Passwort** zugesandt bekommen. Falls dies noch nicht passiert ist, erinnere mich nochmal kurz daran :) Diese Daten brauchst du für deine Anmeldung in der **Plex-App** und [im Browser](https://app.plex.tv/desktop/), worüber du ganz einfach auf die gesamte Mediathek zugreifen kannst.
+
+**Die App "Plex" **ist für so ziemlich jedes Endgerät verfügbar, sei es für deinen Smart-TV, dein Handy, deinen Fire-TV-Stick, deine PS5 oder dein Apple-TV. Einfach im jeweiligen App-Store vorbeischauen und herunterladen.
 
 Plexflix kannst du dann so einfach und intuitiv benutzen wie z.B. Netflix, inklusive Überspringen von Intros, automatischem Abspielen der nächsten Folge und Synchronisierung deines Fortschritts über alle Geräte hinweg. Außerdem kommen täglich neue Inhalte hinzu!
 
