@@ -21,7 +21,7 @@ Der Server ist von ca. 7:30 Uhr morgens bis 2:00 Uhr nachts erreichbar. Dazwisch
 ## Hä? Der Server funktioniert grade nicht!
 Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. Bevor du mir bescheid sagst, damit ich alles schnellstmöglich wieder ans Laufen bekomme, schau bitte nach, ob es an deiner Internetverbindung oder einer falsch eingestellten [Bandbreite](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#bandbreite-einstellen) liegt.
 
-[Auf dieser Seite](http://status.rinderhack.net) kannst du den Status aller relevanten Dienste einsehen. 
+[Auf dieser Seite](https://status.rinderhack.net/status/plex) kannst du den Status aller relevanten Dienste einsehen. 
 
 ## Was, wenn ich etwas schauen möchte, das nicht auf Plexflix ist?
 Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das **Request-Tool** gewährt. **Das Request-Tool erreichst du unter der dir zugesandten Adresse**. Dort kannst du Filme und Serien anfragen, die du gerne auf Plexflix sehen würdest.
