@@ -16,7 +16,7 @@ Du wirst im Laufe deiner Einladung zum Streamen von mir **einen Benutzernamen un
 Plexflix kannst du dann so einfach und intuitiv benutzen wie z.B. Netflix, inklusive Überspringen von Intros, automatischem Abspielen der nächsten Folge und Synchronisierung deines Fortschritts über alle Geräte hinweg. Außerdem kommen täglich neue Inhalte hinzu!
 
 ## Serverzeiten
-Der Server ist von ca. 7:30 Uhr morgens bis 2:00 Uhr nachts erreichbar. Dazwischen ist er für automatische Wartungsarbeiten sowie aus Stromspargründen nicht erreichbar.
+Der Server ist von ca. 7:45 Uhr morgens bis 1:45 Uhr nachts erreichbar. Dazwischen ist er für automatische Wartungsarbeiten sowie aus Stromspargründen nicht erreichbar.
 
 ## Hä? Der Server funktioniert grade nicht!
 Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. Bevor du mir bescheid sagst, damit ich alles schnellstmöglich wieder ans Laufen bekomme, schau bitte nach, ob es an deiner Internetverbindung oder einer falsch eingestellten [Bandbreite](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#bandbreite-einstellen) liegt.
@@ -28,4 +28,4 @@ Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das 
 
 Deine Anfrage wird automatisch bearbeitet, so dass du einen Film bereits innerhalb von ca. 5 Minuten und eine Serie meist etwas später anschauen kannst (das liegt an den unterschiedlichen Datenmengen, die verarbeitet werden müssen).
 
-Angefragte Medien werden nach 40 Tagen in die jeweilige "Bald nicht mehr verfügbar"-Sammlung verschoben und nach 30 weiteren Tagen gelöscht. Du kannst aber alles, was du verpasst hast, dir anzuschauen, jederzeit neu anfragen.
+Angefragte Medien werden nach 40 Tagen in die jeweilige "Bald nicht mehr verfügbar"-Sammlung verschoben und nach 30 weiteren Tagen gelöscht. Du kannst aber alles, was du verpasst hast, dir anzuschauen, jederzeit neu anfragen. Bitte beachte, dass Medien nur während der File-Server-Uptimes geladen werden können.
