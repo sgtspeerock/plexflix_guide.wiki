@@ -1,5 +1,3 @@
-# Plexflix Regeln
-
 ## 1. Account-Sharing
 Bitte nutze deinen Account nur selbst und teile deine Zugangsdaten nicht. Das schützt unseren Server und sorgt für alle für eine gute Streaming-Qualität.
 
