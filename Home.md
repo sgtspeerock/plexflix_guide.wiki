@@ -2,20 +2,12 @@
 
 # Willkommen bei Plexflix!
 
-Hier findest du alle wichtigen Infos, um Plexflix optimal zu nutzen. Ich hoste den Server, die Nutzung ist legal und für dich kostenlos. Sämtliche Kosten trage ich.
+Hier findest du alle wichtigen Infos, um Plexflix optimal zu nutzen. Ich hoste den Server, die Nutzung ist legal und für dich kostenlos. Sämtliche Kosten für Betrieb und Lizenzen liegen bei mir.
 
-Bitte starte mit der [Ersteinrichtung](Ersteinrichtung), um deine Bandbreite und das Menü richtig einzustellen.
+* Bitte starte mit der [Ersteinrichtung](Ersteinrichtung), um deine Bandbreite und das Menü richtig einzustellen.
 
-Vergiss nicht, auch die [Regeln](Regeln) zu lesen, damit wir alle ein gutes Erlebnis haben.
+* Vergiss nicht, auch die [Regeln](Regeln) zu lesen, damit wir alle ein gutes Erlebnis haben.
 
-Wenn du besondere Inhalte wünschst, nutze das [Request-Tool](Request-Tool).
+* Wenn du besondere Inhalte wünschst, nutze das [Request-Tool](Request-Tool).
 
-Aktuelle Serverinformationen gibt es auf der Seite [Serverstatus](Serverstatus).
-
----
-
-## Schnellzugriffe
-- [Ersteinrichtung](Ersteinrichtung)
-- [Regeln](Regeln)
-- [Request-Tool](Request-Tool)
-- [Serverstatus](Serverstatus)
+* Aktuelle Serverinformationen gibt es auf der Seite [Serverstatus](Serverstatus).
