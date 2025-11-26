@@ -6,7 +6,7 @@ Du bekommst von mir einen Benutzernamen und ein Passwort für die Plex-App und d
 Plexflix nutzt du so einfach wie Netflix: Du kannst Intros überspringen, die nächste Folge automatisch abspielen und dein Wiedergabe-Fortschritt wird auf all deinen Geräten synchronisiert.
 
 ## Bandbreite einstellen
-Stell deine Bandbreite auf ca. 5 - 8 MBit/s ein, damit das Streaming flüssig läuft. Achte darauf, dass deine Internetleitung genug Speed bietet.
+Stell deine Bandbreite auf ca. 5 - 8 Mbit/s ein, damit das Streaming flüssig läuft. Achte darauf, dass deine Internetleitung genug Speed bietet.
 
 ## Mediatheken und Hauptmenü
 Beim ersten Start siehst du nur Plex-eigene Inhalte. Ich zeige dir (im Browser), wie du das Menü anpasst, damit nur Plexflix-eigene Medien sichtbar sind:
