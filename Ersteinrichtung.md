@@ -1,6 +1,9 @@
-# Ersteinrichtung bei Plexflix
-
 Damit du Plexflix voll nutzen kannst, richten wir gemeinsam ein paar Dinge ein.
+
+## Wie kann ich Plex schauen?
+Du bekommst von mir einen Benutzernamen und ein Passwort für die Plex-App und den Browser. Melde dich mit diesen Daten in der Plex-App an, die es für fast alle Endgeräte gibt (Smart-TV, Handy, Fire-TV-Stick, PS5, Apple-TV, etc.). Alternativ kannst du über den Browser unter [app.plex.tv/desktop](https://app.plex.tv/desktop/) auf die Mediathek zugreifen.
+
+Plexflix nutzt du so einfach wie Netflix: Du kannst Intros überspringen, die nächste Folge automatisch abspielen und dein Wiedergabe-Fortschritt wird auf all deinen Geräten synchronisiert.
 
 ## Bandbreite einstellen
 Stell deine Bandbreite auf ca. 5 - 8 MBit/s ein, damit das Streaming flüssig läuft. Achte darauf, dass deine Internetleitung genug Speed bietet.
