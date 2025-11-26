@@ -14,10 +14,7 @@ Beim ersten Start siehst du nur Plex-eigene Inhalte. Ich zeige dir (im Browser),
 4. Jetzt siehst du nur noch Plexflix-Inhalte.
 
 ## Gesamte Mediathek durchsuchen
-Du kannst die Suchfunktion nutzen oder tiefer eintauchen, indem du z.B. unter "Filme" im Menü auf "Mediathek" klickst.
-
-## Mediathek filtern
-Sortiere und filtere deine Medien nach Genre, Bewertung oder Erscheinungsdatum für bessere Übersicht.
+Du kannst die Suchfunktion nutzen oder tiefer eintauchen, indem du z.B. unter "Filme" im Menü auf "Mediathek" klickst. Hier kannst du auch nach Genre, Jahren und vielen anderen Kriterien filtern und sortieren.
 
 ## Lieblingsschauspieler:innen entdecken
-Klicke auf das Profilbild eines Schauspielers oder einer Schauspielerin, um mehr Filme mit ihnen zu finden.
+Klicke auf das Profilbild eines Schauspielers oder einer Schauspielerin innerhalb einer Serie oder eines Films, um mehr von ihnen zu finden.
