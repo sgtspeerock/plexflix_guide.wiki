@@ -1,5 +1,3 @@
-# Serverstatus und Wartung
-
 ## Erreichbarkeit
 Der Server ist täglich von ca. **7:45 Uhr bis 1:45 Uhr** erreichbar. Außerhalb dieser Zeiten finden automatische Wartungen und Stromsparmaßnahmen statt.
 
