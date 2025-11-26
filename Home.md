@@ -26,4 +26,4 @@ Während der Einrichtung deines Accounts, wurde dir automatisch Zugriff auf das 
 
 Deine Anfrage wird automatisch bearbeitet, so dass du einen Film bereits innerhalb von ca. 5 Minuten und eine Serie meist etwas später anschauen kannst (das liegt an den unterschiedlichen Datenmengen, die verarbeitet werden müssen).
 
-Angefragte Medien werden nach 40 Tagen in die jeweilige "Bald nicht mehr verfügbar"-Sammlung verschoben und nach 30 weiteren Tagen gelöscht. Du kannst aber alles, was du verpasst hast, dir anzuschauen, jederzeit neu anfragen. Bitte beachte, dass Medien nur während der File-Server-Uptimes geladen werden können.
+Angefragte Medien werden nach 14 Tagen in die jeweilige "Bald nicht mehr verfügbar"-Sammlung verschoben und nach 14 weiteren Tagen gelöscht. Du kannst aber alles, was du verpasst hast, dir anzuschauen, jederzeit neu anfragen. Bitte beachte, dass Medien nur während der File-Server-Uptimes geladen werden können.
