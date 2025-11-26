@@ -3,3 +3,6 @@
 
 ## 2. Request-Tool
 Bitte nutze das Request-Tool nur in angemessenem Ausmaß, weil die Verarbeitung großer Datenmengen auf einmal, den Server überlasten kann. D.h. zum Beispiel bitte nicht 16 Staffeln Supernatural auf einmal anfragen. Bitte beachte außerdem, dass die automatisierte Verarbeitung zum Großteil nur Medien in OV zulässt. Gibt es hier vereinzelt andere Ansprüche, einfach kurz bescheid sagen; ich kann dann mal händisch drüberschauen.
+
+## 2. Inaktivität
+Nach zwei Monaten Inaktivität werden Zugänge automatisch deaktiviert. Dadurch wird wieder Platz für neue, aktive User:innen geschaffen.
