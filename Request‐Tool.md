@@ -1,5 +1,3 @@
-# Das Request-Tool bei Plexflix
-
 Du hast Zugriff auf das Request-Tool, mit dem du neue Filme und Serien anfragen kannst.
 
 - Die Adresse hast du mit deinen Zugangsdaten erhalten.
