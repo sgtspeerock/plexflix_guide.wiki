@@ -18,6 +18,9 @@ Plexflix kannst du dann so einfach und intuitiv benutzen wie z.B. Netflix, inklu
 ## Serverzeiten
 Der Server ist von ca. **7:45 Uhr morgens bis 1:45 Uhr nachts** erreichbar. Dazwischen ist er für automatische Wartungsarbeiten sowie aus Stromspargründen nicht erreichbar.
 
+## Film- und Serienkalender
+Eine aktuelle Übersicht über alle bald erscheinenden Filme und Serien gibt es auf dem **Plexflix-Discord-Kanal**. Falls du Zugriff darauf möchtest, gib mir einfach kurz bescheid.
+
 ## Hä? Der Server funktioniert grade nicht!
 Es kann vorkommen, dass der Server sich mal aufhängt und ich es nicht merke. Das äußert sich z.B. darin, dass die Mediatheken nicht erreichbar sind oder auch das Request-Tool (siehe unten) eine Fehlermeldung auswirft. Bevor du mir bescheid sagst, damit ich alles schnellstmöglich wieder ans Laufen bekomme, schau bitte nach, ob es an deiner Internetverbindung oder einer falsch eingestellten [Bandbreite](https://github.com/sgtspeerock/plexflix_guide/wiki/Ersteinrichtung#bandbreite-einstellen) liegt.
 
