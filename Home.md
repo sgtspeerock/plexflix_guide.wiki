@@ -8,6 +8,6 @@ Hier findest du alle wichtigen Infos, um Plexflix optimal zu nutzen. Ich hoste d
 
 * Vergiss nicht, auch die [Regeln](Regeln) zu lesen, damit wir alle ein gutes Erlebnis haben.
 
-* Wenn du besondere Inhalte wünschst, nutze das [Request-Tool](Request-Tool).
+* Wenn du besondere Inhalte wünschst, nutze das Request-Tool.
 
 * Aktuelle Serverinformationen gibt es auf der Seite [Serverstatus](Serverstatus).
